@@ -1,0 +1,19 @@
+{
+    "files.associations": {
+        "auto_init_port.h": "c",
+        "can_device.h": "c",
+        "stdio.h": "c",
+        "stdint.h": "c",
+        "string.h": "c",
+        "epoch_device.h": "c",
+        "cstdlib": "c",
+        "stm32_hal_can.h": "c",
+        "typeinfo": "c",
+        "dji_motor_device.h": "c",
+        "stdlib.h": "c",
+        "epoch_list.h": "c",
+        "compare": "c",
+        "type_traits": "c"
+    },
+    "cortex-debug.openocdPath": "D:\\Program Files (x86)\\msys64\\mingw64\\bin\\openocd.EXE"
+}

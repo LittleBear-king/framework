@@ -1,0 +1,162 @@
+<html>
+<body>
+<pre>
+<h1>�Vision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ��Vision V5.40.0.12
+Copyright (C) 2024 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: king bear, epoch, LIC=HN0AE-5IANV-BS6YX-HGWFE-J8CHR-8WFX7
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.40.0.5
+Toolchain Path:  D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.40.0.5
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      Segger\JL2CM3.dll V2.99.45.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+D:\Users\23002\Desktop\Work\epoch_2025\atk_test\test\MDK-ARM\test.uvprojx
+Project File Date:  06/22/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin'
+Build target 'test'
+compiling epoch_device.c...
+../algorithm/common/data_structure/list/epoch_list.h(100): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\algorithm\common\epoch_device\epoch_device.c: 1 warning, 0 errors
+compiling epoch_device_manager.c...
+../algorithm/common/data_structure/list/epoch_list.h(100): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\algorithm\common\epoch_device\epoch_device_manager.c(59): warning:  #223-D: function "Device_trigger_event" declared implicitly
+      Device_trigger_event(dev, DEVICE_EVENT_REGISTERED);
+..\algorithm\common\epoch_device\epoch_device_manager.c(76): warning:  #223-D: function "Device_trigger_event" declared implicitly
+              Device_trigger_event(dev, DEVICE_EVENT_OFFLINE);
+..\algorithm\common\epoch_device\epoch_device_manager.c(98): warning:  #223-D: function "Device_trigger_event" declared implicitly
+              Device_trigger_event(dev, DEVICE_EVENT_ONLINE);
+..\algorithm\common\epoch_device\epoch_device_manager.c(101): warning:  #223-D: function "Device_trigger_event" declared implicitly
+              Device_trigger_event(dev, DEVICE_EVENT_OFFLINE);
+..\algorithm\common\epoch_device\epoch_device_manager.c: 5 warnings, 0 errors
+compiling can_device.c...
+../algorithm/common/data_structure/list/epoch_list.h(100): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\models\can_device\can_device.h(69): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\models\can_device\can_device.c(20): warning:  #223-D: function "Device_trigger_event" declared implicitly
+      Device_trigger_event(dev, DEVICE_EVENT_ONLINE);
+..\models\can_device\can_device.c(49): warning:  #223-D: function "Device_trigger_event" declared implicitly
+      Device_trigger_event(dev, DEVICE_EVENT_OFFLINE);
+..\models\can_device\can_device.c: 4 warnings, 0 errors
+compiling epoch_device_event.c...
+../algorithm/common/data_structure/list/epoch_list.h(100): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\algorithm\common\epoch_device\epoch_device_event.h(24): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\algorithm\common\epoch_device\epoch_device_event.c(46): warning:  #1293-D: assignment in condition
+      while ((cur = *pp)) {
+..\algorithm\common\epoch_device\epoch_device_event.c(94): warning:  #1-D: last line of file ends without a newline
+  }
+..\algorithm\common\epoch_device\epoch_device_event.c: 4 warnings, 0 errors
+compiling dji_motor_device.c...
+../algorithm/common/data_structure/list/epoch_list.h(100): warning:  #1-D: last line of file ends without a newline
+  #endif
+../models/can_device/can_device.h(69): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\models\dji_motor\dji_motor_device.h(80): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\models\dji_motor\dji_motor_device.c(106): warning:  #223-D: function "Device_trigger_event" declared implicitly
+      Device_trigger_event(dev, DEVICE_EVENT_ONLINE);
+..\models\dji_motor\dji_motor_device.c(195): warning:  #223-D: function "Device_trigger_event" declared implicitly
+      Device_trigger_event(dev, DEVICE_EVENT_OFFLINE);
+..\models\dji_motor\dji_motor_device.c(267): warning:  #223-D: function "get_can_dev_by_index" declared implicitly
+          CanDevice* can_dev = get_can_dev_by_index(can_idx); // 需用户实现
+..\models\dji_motor\dji_motor_device.c(267): error:  #144: a value of type "int" cannot be used to initialize an entity of type "CanDevice *"
+          CanDevice* can_dev = get_can_dev_by_index(can_idx); // 需用户实现
+..\models\dji_motor\dji_motor_device.c(326): error:  #18: expected a ")"
+          meas->abs_angle_deg = (meas->ecd / encoder_cpr * 360.0f;
+..\models\dji_motor\dji_motor_device.c(360): error:  #247: function "DjiMotorDevice_register"  has already been defined
+  void DjiMotorDevice_register(DjiMotorDevice* motor, int can_idx) {
+..\models\dji_motor\dji_motor_device.c(513): error:  #20: identifier "can_dev_list" is undefined
+      EPOCH_LIST_FOREACH(&can_dev_list, can_node) {
+..\models\dji_motor\dji_motor_device.c(340): warning:  #177-D: function "to_rpm"  was declared but never referenced
+  static float to_rpm(float raw_speed, float encoder_resolution, float gear_ratio, float sample_period) {
+..\models\dji_motor\dji_motor_device.c(349): warning:  #177-D: function "to_angle_deg"  was declared but never referenced
+  static float to_angle_deg(float raw_pos, float encoder_resolution, float gear_ratio) {
+..\models\dji_motor\dji_motor_device.c: 8 warnings, 4 errors
+compiling epoch_device_async.c...
+../algorithm/common/data_structure/list/epoch_list.h(100): warning:  #1-D: last line of file ends without a newline
+  #endif
+../algorithm/common/data_structure/queue/epoch_async_queue.h(34): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\algorithm\common\epoch_device\epoch_device_async.h(37): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\algorithm\common\epoch_device\epoch_device_async.c(65): warning:  #1-D: last line of file ends without a newline
+  }
+..\algorithm\common\epoch_device\epoch_device_async.c: 4 warnings, 0 errors
+compiling stm32_hal_can.c...
+../algorithm/common/data_structure/list/epoch_list.h(100): warning:  #1-D: last line of file ends without a newline
+  #endif
+../models/can_device/can_device.h(69): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\BSP\bsp_can_device\stm32_hal_can.h(22): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\BSP\bsp_can_device\stm32_hal_can.c: 3 warnings, 0 errors
+compiling can_test.c...
+../algorithm/common/data_structure/list/epoch_list.h(100): warning:  #1-D: last line of file ends without a newline
+  #endif
+../models/can_device/can_device.h(69): warning:  #1-D: last line of file ends without a newline
+  #endif
+../BSP/bsp_can_device/stm32_hal_can.h(22): warning:  #1-D: last line of file ends without a newline
+  #endif
+../platform/auto_init_port.h(35): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\test\can\can_test.c(56): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\test\can\can_test.c: 5 warnings, 0 errors
+compiling dji_motor.c...
+../algorithm/common/data_structure/list/epoch_list.h(100): warning:  #1-D: last line of file ends without a newline
+  #endif
+../models/can_device/can_device.h(69): warning:  #1-D: last line of file ends without a newline
+  #endif
+../models/dji_motor/dji_motor_device.h(80): warning:  #1-D: last line of file ends without a newline
+  #endif
+../BSP/bsp_can_device/stm32_hal_can.h(22): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\test\dji_motor\dji_motor.c(28): warning:  #223-D: function "DjiMotor_bind_can" declared implicitly
+      DjiMotor_bind_can(motor1, &can1_device);
+..\test\dji_motor\dji_motor.c: 5 warnings, 0 errors
+"test\test.axf" - 4 Error(s), 39 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.1.0.pack
+                ARM::CMSIS@6.1.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.1.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.2.17.1.pack
+                Keil::STM32F4xx_DFP@2.17.1
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_test
+  D:/Users/23002/AppData/Local/ARM/CMSIS/6.1.0/CMSIS/Core/Include
+  D:/Users/23002/AppData/Local/Keil/STM32F4xx_DFP/2.17.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.1.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Target not created.
+Build Time Elapsed:  00:00:04
+</pre>
+</body>
+</html>

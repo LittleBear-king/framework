@@ -1,0 +1,9 @@
+test\epoch_device_manager.o: ..\algorithm\common\epoch_device\epoch_device_manager.c
+test\epoch_device_manager.o: ..\algorithm\common\epoch_device\epoch_device_manager.h
+test\epoch_device_manager.o: D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+test\epoch_device_manager.o: ..\algorithm\common\epoch_device\epoch_device.h
+test\epoch_device_manager.o: ../algorithm/common/data_structure/list/epoch_list.h
+test\epoch_device_manager.o: D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+test\epoch_device_manager.o: D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+test\epoch_device_manager.o: D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+test\epoch_device_manager.o: D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

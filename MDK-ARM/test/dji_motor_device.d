@@ -1,0 +1,10 @@
+test\dji_motor_device.o: ..\models\dji_motor\dji_motor_device.c
+test\dji_motor_device.o: ../algorithm/common/epoch_device/epoch_device.h
+test\dji_motor_device.o: ../algorithm/common/data_structure/list/epoch_list.h
+test\dji_motor_device.o: D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+test\dji_motor_device.o: D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+test\dji_motor_device.o: ..\models\dji_motor\dji_motor_device.h
+test\dji_motor_device.o: ../models/can_device/can_device.h
+test\dji_motor_device.o: D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+test\dji_motor_device.o: D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+test\dji_motor_device.o: D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

@@ -1,0 +1,47 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Users\23002\AppData\Local\Keil_v5\ARM\ARMCC\Bin'
+Build target 'test'
+compiling dji_motor_device.c...
+../algorithm/common/data_structure/list/epoch_list.h(98): warning:  #1-D: last line of file ends without a newline
+  #endif
+../models/can_device/can_device.h(69): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\models\dji_motor\dji_motor_device.h(77): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\models\dji_motor\dji_motor_device.c(105): warning:  #223-D: function "Device_trigger_event" declared implicitly
+      Device_trigger_event(dev, DEVICE_EVENT_ONLINE);
+..\models\dji_motor\dji_motor_device.c(194): warning:  #223-D: function "Device_trigger_event" declared implicitly
+      Device_trigger_event(dev, DEVICE_EVENT_OFFLINE);
+..\models\dji_motor\dji_motor_device.c(239): warning:  #223-D: function "get_can_dev_by_index" declared implicitly
+          CanDevice* can_dev = get_can_dev_by_index(can_idx); // 需用户实现
+..\models\dji_motor\dji_motor_device.c(239): error:  #144: a value of type "int" cannot be used to initialize an entity of type "CanDevice *"
+          CanDevice* can_dev = get_can_dev_by_index(can_idx); // 需用户实现
+..\models\dji_motor\dji_motor_device.c(292): error:  #136: struct "<unnamed>"  has no field "temperature"
+      meas->temperature   = data[6];
+..\models\dji_motor\dji_motor_device.c(320): error:  #247: function "DjiMotorDevice_register"  has already been defined
+  void DjiMotorDevice_register(DjiMotorDevice* motor, int can_idx) {
+..\models\dji_motor\dji_motor_device.c(397): error:  #136: struct "<unnamed>"  has no field "temperature"
+                  meas->temperature   = data[6];
+..\models\dji_motor\dji_motor_device.c(439): error:  #136: struct "<unnamed>"  has no field "temperature"
+          meas->temperature   = data[6];
+..\models\dji_motor\dji_motor_device.c(448): error:  #20: identifier "can_dev_list" is undefined
+      EPOCH_LIST_FOREACH(&can_dev_list, can_node) {
+..\models\dji_motor\dji_motor_device.c(300): warning:  #177-D: function "to_rpm"  was declared but never referenced
+  static float to_rpm(float raw_speed, float encoder_resolution, float gear_ratio, float sample_period) {
+..\models\dji_motor\dji_motor_device.c(309): warning:  #177-D: function "to_angle_deg"  was declared but never referenced
+  static float to_angle_deg(float raw_pos, float encoder_resolution, float gear_ratio) {
+..\models\dji_motor\dji_motor_device.c: 8 warnings, 6 errors
+compiling dji_motor.c...
+../algorithm/common/data_structure/list/epoch_list.h(98): warning:  #1-D: last line of file ends without a newline
+  #endif
+../models/can_device/can_device.h(69): warning:  #1-D: last line of file ends without a newline
+  #endif
+../models/dji_motor/dji_motor_device.h(77): warning:  #1-D: last line of file ends without a newline
+  #endif
+../BSP/bsp_can_device/stm32_hal_can.h(22): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\test\dji_motor\dji_motor.c(28): warning:  #223-D: function "DjiMotor_bind_can" declared implicitly
+      DjiMotor_bind_can(motor1, &can1_device);
+..\test\dji_motor\dji_motor.c: 5 warnings, 0 errors
+"test\test.axf" - 6 Error(s), 13 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:01
